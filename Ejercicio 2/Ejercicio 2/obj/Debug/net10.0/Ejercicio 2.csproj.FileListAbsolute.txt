@@ -1,0 +1,17 @@
+C:\Users\vtodorov\Documents\GitHub\ACT01.-Funcionamiento-hilos-y-procesos\Ejercicio 2\Ejercicio 2\bin\Debug\net10.0\Ejercicio 2.exe
+C:\Users\vtodorov\Documents\GitHub\ACT01.-Funcionamiento-hilos-y-procesos\Ejercicio 2\Ejercicio 2\bin\Debug\net10.0\Ejercicio 2.deps.json
+C:\Users\vtodorov\Documents\GitHub\ACT01.-Funcionamiento-hilos-y-procesos\Ejercicio 2\Ejercicio 2\bin\Debug\net10.0\Ejercicio 2.runtimeconfig.json
+C:\Users\vtodorov\Documents\GitHub\ACT01.-Funcionamiento-hilos-y-procesos\Ejercicio 2\Ejercicio 2\bin\Debug\net10.0\Ejercicio 2.runtimeconfig.dev.json
+C:\Users\vtodorov\Documents\GitHub\ACT01.-Funcionamiento-hilos-y-procesos\Ejercicio 2\Ejercicio 2\bin\Debug\net10.0\Ejercicio 2.dll
+C:\Users\vtodorov\Documents\GitHub\ACT01.-Funcionamiento-hilos-y-procesos\Ejercicio 2\Ejercicio 2\bin\Debug\net10.0\Ejercicio 2.pdb
+C:\Users\vtodorov\Documents\GitHub\ACT01.-Funcionamiento-hilos-y-procesos\Ejercicio 2\Ejercicio 2\obj\Debug\net10.0\Ejercicio 2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vtodorov\Documents\GitHub\ACT01.-Funcionamiento-hilos-y-procesos\Ejercicio 2\Ejercicio 2\obj\Debug\net10.0\Ejercicio 2.AssemblyInfoInputs.cache
+C:\Users\vtodorov\Documents\GitHub\ACT01.-Funcionamiento-hilos-y-procesos\Ejercicio 2\Ejercicio 2\obj\Debug\net10.0\Ejercicio 2.AssemblyInfo.cs
+C:\Users\vtodorov\Documents\GitHub\ACT01.-Funcionamiento-hilos-y-procesos\Ejercicio 2\Ejercicio 2\obj\Debug\net10.0\Ejercicio 2.csproj.CoreCompileInputs.cache
+C:\Users\vtodorov\Documents\GitHub\ACT01.-Funcionamiento-hilos-y-procesos\Ejercicio 2\Ejercicio 2\obj\Debug\net10.0\Ejercicio 2.sourcelink.json
+C:\Users\vtodorov\Documents\GitHub\ACT01.-Funcionamiento-hilos-y-procesos\Ejercicio 2\Ejercicio 2\obj\Debug\net10.0\Ejercicio 2.dll
+C:\Users\vtodorov\Documents\GitHub\ACT01.-Funcionamiento-hilos-y-procesos\Ejercicio 2\Ejercicio 2\obj\Debug\net10.0\refint\Ejercicio 2.dll
+C:\Users\vtodorov\Documents\GitHub\ACT01.-Funcionamiento-hilos-y-procesos\Ejercicio 2\Ejercicio 2\obj\Debug\net10.0\Ejercicio 2.pdb
+C:\Users\vtodorov\Documents\GitHub\ACT01.-Funcionamiento-hilos-y-procesos\Ejercicio 2\Ejercicio 2\obj\Debug\net10.0\Ejercicio 2.genruntimeconfig.cache
+C:\Users\vtodorov\Documents\GitHub\ACT01.-Funcionamiento-hilos-y-procesos\Ejercicio 2\Ejercicio 2\obj\Debug\net10.0\ref\Ejercicio 2.dll
+C:\Users\vtodorov\Documents\GitHub\ACT01.-Funcionamiento-hilos-y-procesos\Ejercicio 2\Ejercicio 2\obj\Debug\net10.0\Ejercici.2911D400.Up2Date
