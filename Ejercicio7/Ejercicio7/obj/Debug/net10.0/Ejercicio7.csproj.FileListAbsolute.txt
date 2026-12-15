@@ -1,0 +1,5 @@
+C:\Users\vtodorov\Documents\GitHub\ACT01.-Funcionamiento-hilos-y-procesos\Ejercicio7\Ejercicio7\obj\Debug\net10.0\Ejercicio7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\vtodorov\Documents\GitHub\ACT01.-Funcionamiento-hilos-y-procesos\Ejercicio7\Ejercicio7\obj\Debug\net10.0\Ejercicio7.AssemblyInfoInputs.cache
+C:\Users\vtodorov\Documents\GitHub\ACT01.-Funcionamiento-hilos-y-procesos\Ejercicio7\Ejercicio7\obj\Debug\net10.0\Ejercicio7.AssemblyInfo.cs
+C:\Users\vtodorov\Documents\GitHub\ACT01.-Funcionamiento-hilos-y-procesos\Ejercicio7\Ejercicio7\obj\Debug\net10.0\Ejercicio7.csproj.CoreCompileInputs.cache
+C:\Users\vtodorov\Documents\GitHub\ACT01.-Funcionamiento-hilos-y-procesos\Ejercicio7\Ejercicio7\obj\Debug\net10.0\Ejercicio7.sourcelink.json
