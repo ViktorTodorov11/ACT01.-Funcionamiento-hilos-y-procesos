@@ -3,8 +3,32 @@
   "WorkspaceRootPath": "C:\\Users\\vtodorov\\Documents\\GitHub\\ACT01.-Funcionamiento-hilos-y-procesos\\Ejercicio9\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{6C88B22C-6556-4D3E-BC43-3C4B224E79E5}|Ejercicio9\\Ejercicio9.csproj|c:\\users\\vtodorov\\documents\\github\\act01.-funcionamiento-hilos-y-procesos\\ejercicio9\\ejercicio9\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{6C88B22C-6556-4D3E-BC43-3C4B224E79E5}|Ejercicio9\\Ejercicio9.csproj|solutionrelative:ejercicio9\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D45C2815-EB9D-349C-FA38-B2C7165BB9C6}|Ejercicio9\\Ejercicio9.csproj|c:\\users\\vtodorov\\documents\\github\\act01.-funcionamiento-hilos-y-procesos\\ejercicio9\\ejercicio9\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D45C2815-EB9D-349C-FA38-B2C7165BB9C6}|Ejercicio9\\Ejercicio9.csproj|solutionrelative:ejercicio9\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vtodorov\\Documents\\GitHub\\ACT01.-Funcionamiento-hilos-y-procesos\\Ejercicio9\\CuentaBancaria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:CuentaBancaria.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vtodorov\\Documents\\GitHub\\ACT01.-Funcionamiento-hilos-y-procesos\\Ejercicio9\\BufferTransacciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BufferTransacciones.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vtodorov\\Documents\\GitHub\\ACT01.-Funcionamiento-hilos-y-procesos\\Ejercicio9\\Banco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Banco.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vtodorov\\Documents\\GitHub\\ACT01.-Funcionamiento-hilos-y-procesos\\Ejercicio9\\Transaccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Transaccion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vtodorov\\Documents\\GitHub\\ACT01.-Funcionamiento-hilos-y-procesos\\Ejercicio9\\Trabajador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Trabajador.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vtodorov\\Documents\\GitHub\\ACT01.-Funcionamiento-hilos-y-procesos\\Ejercicio9\\Lector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Lector.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,8 +38,78 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 5,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CuentaBancaria.cs",
+              "DocumentMoniker": "C:\\Users\\vtodorov\\Documents\\GitHub\\ACT01.-Funcionamiento-hilos-y-procesos\\Ejercicio9\\CuentaBancaria.cs",
+              "RelativeDocumentMoniker": "CuentaBancaria.cs",
+              "ToolTip": "C:\\Users\\vtodorov\\Documents\\GitHub\\ACT01.-Funcionamiento-hilos-y-procesos\\Ejercicio9\\CuentaBancaria.cs",
+              "RelativeToolTip": "CuentaBancaria.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T16:33:55.475Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BufferTransacciones.cs",
+              "DocumentMoniker": "C:\\Users\\vtodorov\\Documents\\GitHub\\ACT01.-Funcionamiento-hilos-y-procesos\\Ejercicio9\\BufferTransacciones.cs",
+              "RelativeDocumentMoniker": "BufferTransacciones.cs",
+              "ToolTip": "C:\\Users\\vtodorov\\Documents\\GitHub\\ACT01.-Funcionamiento-hilos-y-procesos\\Ejercicio9\\BufferTransacciones.cs",
+              "RelativeToolTip": "BufferTransacciones.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T16:33:55.434Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Banco.cs",
+              "DocumentMoniker": "C:\\Users\\vtodorov\\Documents\\GitHub\\ACT01.-Funcionamiento-hilos-y-procesos\\Ejercicio9\\Banco.cs",
+              "RelativeDocumentMoniker": "Banco.cs",
+              "ToolTip": "C:\\Users\\vtodorov\\Documents\\GitHub\\ACT01.-Funcionamiento-hilos-y-procesos\\Ejercicio9\\Banco.cs",
+              "RelativeToolTip": "Banco.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T16:33:55.386Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Transaccion.cs",
+              "DocumentMoniker": "C:\\Users\\vtodorov\\Documents\\GitHub\\ACT01.-Funcionamiento-hilos-y-procesos\\Ejercicio9\\Transaccion.cs",
+              "RelativeDocumentMoniker": "Transaccion.cs",
+              "ToolTip": "C:\\Users\\vtodorov\\Documents\\GitHub\\ACT01.-Funcionamiento-hilos-y-procesos\\Ejercicio9\\Transaccion.cs",
+              "RelativeToolTip": "Transaccion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T16:33:44.71Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Trabajador.cs",
+              "DocumentMoniker": "C:\\Users\\vtodorov\\Documents\\GitHub\\ACT01.-Funcionamiento-hilos-y-procesos\\Ejercicio9\\Trabajador.cs",
+              "RelativeDocumentMoniker": "Trabajador.cs",
+              "ToolTip": "C:\\Users\\vtodorov\\Documents\\GitHub\\ACT01.-Funcionamiento-hilos-y-procesos\\Ejercicio9\\Trabajador.cs",
+              "RelativeToolTip": "Trabajador.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T16:33:44.588Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -24,11 +118,25 @@
               "RelativeDocumentMoniker": "Ejercicio9\\Program.cs",
               "ToolTip": "C:\\Users\\vtodorov\\Documents\\GitHub\\ACT01.-Funcionamiento-hilos-y-procesos\\Ejercicio9\\Ejercicio9\\Program.cs",
               "RelativeToolTip": "Ejercicio9\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-15T16:20:00.061Z",
+              "WhenOpened": "2026-12-15T16:33:16.789Z",
               "EditorCaption": "",
               "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Lector.cs",
+              "DocumentMoniker": "C:\\Users\\vtodorov\\Documents\\GitHub\\ACT01.-Funcionamiento-hilos-y-procesos\\Ejercicio9\\Lector.cs",
+              "RelativeDocumentMoniker": "Lector.cs",
+              "ToolTip": "C:\\Users\\vtodorov\\Documents\\GitHub\\ACT01.-Funcionamiento-hilos-y-procesos\\Ejercicio9\\Lector.cs",
+              "RelativeToolTip": "Lector.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-15T16:33:44.532Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
             }
           ]
         }
